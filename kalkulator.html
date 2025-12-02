@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menjumlahkan Dua Bilangan</title>
+</head>
+<body>
+
+    <h2>Menghitung Jumlah Dua Bilangan</h2>
+
+    <input type="number" id="a" onChange="hitung()">
+    <br>
+    +
+    <br>
+    <input type="number" id="b" onChange="hitung()">
+    <br>
+    =
+    <br>
+    <span id="hasil"></span>
+
+    <script>
+        function hitung() {
+            let x = Number(document.getElementById("a").value);
+            let y = Number(document.getElementById("b").value);
+
+            let z = x + y;
+
+            document.getElementById("hasil").innerHTML = z;
+        }
+    </script>
+
+</body>
+</html>
